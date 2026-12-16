@@ -7,3 +7,5 @@ This is my first DevOps practice project on AWS EC2.
 - Linux
 - Git
 - AWS EC2
+
+Deployment environment: AWS EC2 Ubuntu
